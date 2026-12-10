@@ -10,3 +10,5 @@ python3 adventure.py
 ```
 
 Follow the numbered choices to explore the story. At the end, choose `y` to play again or `n` to quit. Invalid choices are rejected and you can try again.
+
+When each adventure ends, the game reports how many story choices you made during that playthrough.
