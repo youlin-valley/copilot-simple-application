@@ -13,6 +13,7 @@ def play_game():
         "Do you take the forest trail (1) or enter the cave (2)? ",
         ("1", "2"),
     )
+    choices_made = 1
 
     if path == "1":
         print("\nThe forest trail splits at a rushing river.")
@@ -20,6 +21,7 @@ def play_game():
             "Cross the old bridge (1) or visit a nearby cabin (2)? ",
             ("1", "2"),
         )
+        choices_made += 1
         if choice == "1":
             print("\nThe bridge holds! You reach the mountain and find the treasure. You win!")
         else:
@@ -30,10 +32,13 @@ def play_game():
             "Follow the glowing crystals (1) or walk beside the stream (2)? ",
             ("1", "2"),
         )
+        choices_made += 1
         if choice == "1":
             print("\nThe crystals light the way to a chest of treasure. You win!")
         else:
             print("\nThe stream leads you to an underground lake, where a boat carries you back outside. The adventure ends safely.")
+
+    print(f"You made {choices_made} choices during this playthrough.")
 
 
 def main():
